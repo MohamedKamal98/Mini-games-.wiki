@@ -1,1 +1,1 @@
-# ## # Welcome to the Mini-games- wiki!
+#  Welcome to the Mini-games- wiki!
